@@ -1,5 +1,5 @@
 {
-  "name": "openrpc-mcp-server",
+  "name": "@iflow-mcp/openrpc-mcp-server",
   "version": "0.1.2",
   "description": "OpenRPC MCP server",
   "main": "./build/index.js",
